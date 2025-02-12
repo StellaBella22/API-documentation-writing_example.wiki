@@ -1,10 +1,38 @@
-Welcome to the API-documentation-writing_example wiki!
+= Welcome to the API-documentation-writing_example wiki!
 
 
-This is my AsciiDoc text
+This is my https://GitHub.com[GitHub] text
+This is copywrighted(R) material
+
+This is ^superscript^ text.
+
+
+This is ~subscript~ text.
 
 
 
+[%header,%footer Cols = "1 , 1a"]
+[%autowidth.stretch]
+
+|===
+
+|First Name  |Last Name 
+>|Mary | Smith 
+|_John_ | *Smith*
+2*|Tom <| Smith
+>.^|Joe | Green
+
+[cols="2,1"]
+!===
+!Kid ! Green
+!Kid ! Smith
+!===
+
+|kid | Green
+w|Jill | Black
+|Pete | Black
+
+|===
 
 
 
