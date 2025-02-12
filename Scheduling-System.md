@@ -1,6 +1,6 @@
 # Reviewing Key Elements and Functions of the Scheduling Browser Window
 
-The Scheduling window is the primary window of the application. It is displayed when you log into the browser. tool. The window has three frames:
+The _**Scheduling**_ window is the primary window of the application. It is displayed when you log into the browser. tool. The window has three frames:
 
 * [Function Bar](#function-bar)
 * [Explorer](#explorer)
