@@ -1,15 +1,17 @@
 # Configuring Features and Options from a Barcode 
 
-The _**Features & Options**_ configuration item allows you to set job requirements based on the build string or barcode. You can create a feature for each position or group of positions that identify a job element for each job type. Additionally, you can create an option for each possible value of the feature.
+The _**Features & Options**_ configuration item allows you to set job requirements based on the build string or barcode. You need to create a feature for each position or group of positions that identifies a job element for each job type. You also need to create an option for each possible value of the position or group of positions. 
 
-## Sample Features & Options Tab
  
 ## Identifying a Feature from a Sample Barcode
 To add a heated seat mat to a job, for example, you need to know the seat location, which is left or right, and if the seat has a heater. In the following sample barcode, position 17 identifies the seat location. Using the sample barcode below, position 17 identifies the seat location and has a value of 1 for a left-hand seat and 2 for a right-hand seat. Position 24 indicates if the heater is included for the job. The value for this position can be H if the heater is needed for the job and x if not.
-
  
-To create the job on the production line, configure a feature that looks at position 17 for the seat location and position 24 to determine of the heater is present. Next, create two options: one to define a left hand seat. One to define a right hand seat.
- to define a left hand seat anfor the feature. One option looks for a 1 in position 17 to create a left-hand seat. A second option would look for the number 2 in position 17 to create a right-hand seat. Both options would look for an H in position 24.
+To create the job on the production line for both a left-hand seat and right-hand seat with a heater:
+1. Define a feature that looks at position 17 for the seat location and position 24 to determine if the heater is present. 
+1. Create two options: one for a left-hand seat and one for a right-hand seat. 
+1. Assign the left-hand seat a value of 1. 
+1. Assign the right-hand seat a value of 2. 
+1. Assign both options an H in position 24.
 
 After you identify each feature and its options, the next step is to associate any other production elements (components, fasteners, tasks, tests, attributes, and defects needed to complete the job. You may want to create these elements before you create the jobs. Working with the plant engineering team, you can identify the features associated with each barcode or build string position, their values, and the requirements for each feature and option.
 
@@ -61,12 +63,12 @@ Generic Device if a part number attribute is not assigned.
     1. ii.	Select the check box for the applicable defect layouts to include from the available options. If you don't select any layouts, all possible layouts for the feature job type will be available.
     1. iii.	Select the check box for the applicable attribute locations. Defects for the locations are displayed.
     1. iv.	Select the check box for each required defect.
-1. Note: Right-click in the tab to display a drop-down menu with options to check or uncheck all defects.
-1. Note: Be sure to create supporting operations for the requirements. A scan job is necessary to identify a component, for example. A fastening operation is needed to attach fasteners to a component. Inspection operations are needed to identify defects.
-1. 5.	Click Save. The option is added to the Options list box.
-1. 6.	Click OK in the bottom of the window to save the feature.
+1. **Note:** Right-click in the tab to display a drop-down menu with options to check or uncheck all defects.
+1. **Note:** Be sure to create supporting operations for the requirements. A scan job is necessary to identify a component, for example. A fastening operation is needed to attach fasteners to a component. Inspection operations are needed to identify defects.
+1. 5.	Click **Save**. The option is added to the Options list box.
+1. 6.	Click **OK** at the bottom of the window to save the feature.
 
-## Cloning Options 
+## Managing Options 
 When adding multiple options to a feature, you can create new options using the steps listed above. You can also clone the option. Cloning an option duplicates all information associated with the option, including any selections from the requirement tabs. You may want to clone an option if only minor changes are needed. If an option has many differences, it may be quicker to create the option from scratch.
 To clone an option:
 1.	Right-click the option in the Options list box.
@@ -77,7 +79,7 @@ The Cloning An Option window is displayed. [View?](javascript:TextPopup(this))
 5.	Click Save to save the cloned option.
 6.	Click OK to save the changes to the feature.
 
-### Editing an Option 
+## Editing an Option 
 
 To edit an option:
 <ol>
@@ -89,7 +91,7 @@ To edit an option:
 1. Click **OK** to save the changes to the feature.
 </ol>
 
-### Deleting an Option 
+##Deleting an Option 
 
 To delete an option:
 
