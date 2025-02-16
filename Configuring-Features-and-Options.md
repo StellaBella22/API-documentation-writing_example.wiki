@@ -20,35 +20,31 @@ Step-by-step directions for creating, editing, and deleting features and options
 ## Creating a Feature
 
 To create a new feature:
-<ol>
-<li>	Double-click in the **Features & Options** tab and click **New Feature** in the drop-down menu. The Editing Options of Feature window is displayed. [View?](javascript:TextPopup(this))</li>
-<li>Complete the Feature group box.</li>
-<ol>
-    <li>Enter a name for the feature in the local language. Be sure to include the seat side in the name (e.g., LH-Back Assembly, RH-Back Assembly)</li>
-   <li> Select the job type for which this feature is used from the Job Type drop-down list. If a feature is used on multiple job types, you should create a separate feature for each job type.</li>
- > Note: You must assign a job type to a feature to save the configuration. An error is generated if you try to save a configuration that has a feature without a job type assigned.
 
-    <li>Select the Enabled check box.</li>
-* Enter a description for the feature in English if English is not used in the Name field.
-* Enter the starting barcode position for which you are creating the feature. If the feature uses only one barcode position, enter that position here.
-* Enter a selection mask if the more than one non-consecutive barcode position is needed to identify a feature.
->In the example above, the barcode positions are not consecutive so you need a selection mask to signal which barcode positions to read. The selection mask for this example would be OxxxxxxxO, where the first O represents the position specified in the Position in Barcode field. the progtam begins reading the barcode at position 16, skips the next seven positions and reads position 24.
+1. Double-click in the **Features & Options** tab and click **New Feature** in the drop-down menu. The Editing Options of Feature window is displayed. [View?](javascript:TextPopup(this))
+1. Complete the Feature group box.
+1. Enter a name for the feature in the local language. Be sure to include the seat side in the name (e.g., LH-Back Assembly, RH-Back Assembly).
+1. Select the job type for which this feature is used from the Job Type drop-down list. If a feature is used on multiple job types, you should create a separate feature for each job type.
+
+   **Note:** You must assign a job type to a feature to save the configuration. An error is generated if you try to save a configuration that has a feature without a job type assigned.
+
+1. Select the Enabled check box.
+1. Enter a description for the feature in English if English is not used in the Name field.
+1. Enter the starting barcode position for which you are creating the feature. If the feature uses only one barcode position, enter that position here.
+Enter a selection mask if tmore than one non-consecutive barcode position is needed to identify a feature.
+In the example above, the barcode positions are not consecutive so you need a selection mask to signal which barcode positions to read. The selection mask for this example would be OxxxxxxxO, where the first O represents the position specified in the Position in the Barcode field. the program begins reading the barcode at position 16, skips the next seven positions, and then reads position 24.
 - If only one barcode position is needed, leave this field blank.
 - If multiple barcode positions are used but are consecutive, leave this field blank.
 1. Create the first option for the feature.
 * Click Create in the Options group box. The Creating a New Option group box is enabled.
 * Enter an option code. The option code is the concatenated values of the possible combinations resulting from the mask being applied over the build string. They are values that would have to be matched when the barcode is scanned. Continuing with the heated seat mat example, you would create an option code of 1H.
-    * Enter a name for the option. You may want to use a value that describes the option. You can also use the option code.
-    * Enter a description, if applicable.
-    * Enter a display name to display if the Name is too long.  
-    *	Select a part number from the drop-down list.
-Parts are  maintained in the Part Numbers configuration item.  The part number selected here is passed to the Binning and Checkpoint operations and the 
-Job Status Monitor
-Generic Device if a part number attribute is not assigned.
-</ol>
+    Enter a name for the option. You may want to use a value that describes the option. You can also use the option code.
+    Enter a description, if applicable.
+    Enter a display name to display if the Name is too long.  
+    Select a part number from the drop-down list. Parts are maintained in the Part Numbers configuration item.  
+
   
 1. Add the requirements needed to complete the option by clicking a requirements tab and selecting the necessary items.
- 
 1. Add any component, fastener, task, and test requirements for the option
 
 - Click the tab to display possible requirements.
@@ -56,11 +52,11 @@ Generic Device if a part number attribute is not assigned.
 1. Add any attribute requirements.
  - Click the Attribute tab to list all attributes.  
  - Select the check box for a required attribute.
-1. iii.	Select the attribute item from the drop-down list in the Item field. Its value is displayed.
-1. iv.	Repeat the previous two steps for each required attribute.
-1. c.	Add any defect requirements.
-    1. i.	Click the Defect tab to list all defects.  
-    1. ii.	Select the check box for the applicable defect layouts to include from the available options. If you don't select any layouts, all possible layouts for the feature job type will be available.
+1. Select the attribute item from the drop-down list in the Item field. Its value is displayed.
+1. Repeat the previous two steps for each required attribute.
+1. Add any defect requirements.
+    1. Click the Defect tab to list all defects.  
+    1. Select the check box for the applicable defect layouts to include from the available options. If you don't select any layouts, all possible layouts for the feature job type will be available.
     1. iii.	Select the check box for the applicable attribute locations. Defects for the locations are displayed.
     1. iv.	Select the check box for each required defect.
 1. **Note:** Right-click in the tab to display a drop-down menu with options to check or uncheck all defects.
